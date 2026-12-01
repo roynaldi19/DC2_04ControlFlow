@@ -1,4 +1,4 @@
-package `01IfStatement`
+package `01If`
 
 fun main() {
     val pendapatan = 9000

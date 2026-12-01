@@ -1,4 +1,4 @@
-package `02WhenExpression`
+package `02When`
 
 fun main() {
     val value = readln().toInt()
